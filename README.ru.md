@@ -293,7 +293,9 @@ make cs-fix
 make test
 ```
 
-CI прогоняет `composer build` на PHP 8.3, 8.4 и 8.5.
+CI прогоняет `composer build` на PHP 8.3, 8.4 и 8.5, а на 8.6 —
+`validate → normalize → psalm → test` (php-cs-fixer пока не принимает
+синтаксис 8.6).
 
 ## Лицензия
 

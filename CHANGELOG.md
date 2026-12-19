@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Enh #27: Add PHP 8.6 support.
+
 ## 1.0.6 — 2026-11-23
 
 - Require `yiisoft/validator` ^2.6.2 for the fix to [GHSA-c4w6-v59v-38v5](https://github.com/yiisoft/validator/security/advisories/GHSA-c4w6-v59v-38v5).

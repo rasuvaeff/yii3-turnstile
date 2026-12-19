@@ -292,7 +292,9 @@ make cs-fix
 make test
 ```
 
-CI runs `composer build` on PHP 8.3, 8.4, and 8.5.
+CI runs `composer build` on PHP 8.3, 8.4 and 8.5, and `validate →
+normalize → psalm → test` on 8.6 (php-cs-fixer does not accept 8.6
+syntax yet).
 
 ## License
 
