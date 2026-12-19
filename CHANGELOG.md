@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 — 2026-12-19
 
 - Enh #27: Add PHP 8.6 support.
 
