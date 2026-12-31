@@ -67,6 +67,12 @@ make test
   validation context. Omitted when no request is set (`RequestNotSetException`).
 - Code: `declare(strict_types=1)`, `final readonly class`, `#[\Override]`,
   explicit types.
+- **CI steps live in [`rasuvaeff/ci`](https://github.com/rasuvaeff/ci).** The
+  workflows here keep the jobs, their names and the PHP matrix, and call
+  `rasuvaeff/ci/<action>@v1`. Fix a step there, not here. Job names are
+  required checks and `release.yml` looks them up: do not rename them. Any
+  other `uses:` must reference a 40-char commit SHA with a `# vN` comment.
+  Verify with `zizmor --persona=auditor .github/`.
 
 ## When you finish
 
