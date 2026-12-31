@@ -87,6 +87,8 @@ final class Turnstile extends Widget
             ->attribute('data-size', $this->size->value)
             ->render();
 
-        return $script . "\n" . $div;
+        $html = $script . "\n" . $div;
+
+        return $html;
     }
 }
